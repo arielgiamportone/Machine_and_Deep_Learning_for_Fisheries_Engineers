@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Este repositorio está archivado.** La versión mantenida está en **[PesquerosEnIA/ML_DL_FisheriesEngineers](https://github.com/PesquerosEnIA/ML_DL_FisheriesEngineers)**, en la organización Pesqueros en IA.
+> *This repository is archived. The maintained version is at [PesquerosEnIA/ML_DL_FisheriesEngineers](https://github.com/PesquerosEnIA/ML_DL_FisheriesEngineers).*
+
 <div align="center">
 
 # 🐟 Machine Learning & Deep Learning para Ingeniería Pesquera
